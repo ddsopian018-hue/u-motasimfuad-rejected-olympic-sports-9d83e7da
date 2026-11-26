@@ -3,6 +3,10 @@
 Writes one funny single-line sport the Olympics turned down to
 entry.txt inside MAKEFUN_OUTPUT_DIR (default /output).
 Pure standard library, deterministic: the same line every run.
+
+The joke: a sprint to the back of the queue, then six hours of
+standing still — the twist (points docked for sighing) lands
+before the line ends, and a broadcaster could read it deadpan.
 """
 
 import os
